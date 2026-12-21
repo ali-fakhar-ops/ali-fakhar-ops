@@ -20,6 +20,14 @@ Google Apps Script · Make · Zapier · n8n · Gemini API · Claude · Simpro ·
 
 Clear communication, attention to detail and reliable delivery. I've supported the same Australia-based client since 2019, starting in admin support and moving into automation.
 
+## Featured projects
+
+**[Freelancer.com Bid Alerts](https://github.com/ali-fakhar-ops/freelancer-bid-alerts)**: finds matching projects every 2 hours, filters out low-rated clients, and emails a ranked digest with AI-drafted bids. *Apps Script · Freelancer API · Gemini*
+
+**[Lead Generation Agent](https://github.com/ali-fakhar-ops/lead-generation-agent)**: finds small businesses that need admin or automation help, identifies the decision-maker and drafts a personal outreach email for each, all in a Google Sheet. *Apps Script · Serper · Gemini · Prospeo*
+
+**[Nine to Fiveish: AI Video Pipeline](https://github.com/ali-fakhar-ops/nine-to-fiveish-pipeline)**: an end-to-end pipeline that writes, voices, quality-checks and renders animated comedy shorts. *Apps Script · Gemini · Python · Colab*
+
 ## Let's talk
 
 Book a free 20-minute intro call at **[opsanchorhq.com](https://opsanchorhq.com)** or email **ali@opsanchorhq.com**.
